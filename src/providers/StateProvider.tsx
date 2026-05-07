@@ -11,7 +11,7 @@ type ContextType = {
 };
 
 interface StateProps {
-  children: React.ReactElement;
+  children: React.ReactNode;
 }
 
 export const StateContext = createContext({} as ContextType);

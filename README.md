@@ -1,17 +1,17 @@
-# Web3 React Boilerplate
+# Next.js Boilerplate
 
 ## Features
 
 - Modern React setup with the latest tools and libraries.
-- Boilerplate for building web3-enabled applications.
-- Example unit and integration tests included.
+- Next.js App Router with Material UI.
+- Example unit and end-to-end tests included.
 - Code linting and formatting for clean and maintainable code.
 - GitHub workflows for continuous integration.
 
 ## Setup
 
 1. Clone this repository.
-2. Copy the `.env.example` file to `.env` and fill in the variables.
+2. Copy the `.env.example` file to `.env` and fill in any variables you need.
 3. Install the project dependencies by running:
 
    ```bash
@@ -33,16 +33,16 @@ Available scripts that can be run using `pnpm`:
 | `prettier:fix` | Format code using Prettier and automatically fix issues.     |
 | `format`       | Run Prettier and ESLint to format and fix code issues.       |
 | `format:check` | Check code formatting and linting without making changes.    |
-| `test`         | Run tests using Cypress and Jest                             |
+| `test`         | Run tests using Playwright and Jest                          |
 
 ## Technologies Used
 
 This boilerplate leverages the latest technologies, including:
 
-- [NextJS](https://nextjs.org/)
-- [Wagmi](https://wagmi.sh/)
-- [Viem](https://viem.sh/)
-- [Rainbowkit](https://www.rainbowkit.com/)
+- [Next.js](https://nextjs.org/)
+- [Material UI](https://mui.com/)
+- [Jest](https://jestjs.io/)
+- [Playwright](https://playwright.dev/)
 
 ## Running Tests
 
@@ -54,31 +54,17 @@ To run the tests for this project, you can use the following commands:
   pnpm run test
   ```
 
-- **Run unit tests** using Vitest:
+- **Run unit tests** using Jest:
 
   ```bash
   pnpm run test:unit
   ```
 
 - **Run end-to-end tests** using Playwright:
+
   ```bash
   pnpm run test:e2e
   ```
-
-### Test Setup
-
-Before runnin the end-to-end tests, configure environment variables by adding the following to your `.env` file:
-
-```bash
-NEXT_PUBLIC_RPC_URL=your_rpc_url
-NEXT_PUBLIC_IS_PLAYWRIGHT='true'
-```
-
-After configuring the environment, run the tests using:
-
-```bash
-pnpm run test:e2e
-```
 
 ## Theme Customization
 

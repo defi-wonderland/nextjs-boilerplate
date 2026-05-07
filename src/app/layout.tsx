@@ -4,22 +4,20 @@ import { Providers } from '~/providers';
 import { LayoutContent } from './layout-content';
 
 export const metadata: Metadata = {
-  title: 'Web3 Boilerplate',
-  description: 'Web3 Boilerplate by Wonderland.',
+  title: 'Next.js Boilerplate',
+  description: 'Next.js Boilerplate.',
   robots: 'noindex',
   icons: {
     icon: '/favicon.ico',
   },
   openGraph: {
-    title: 'Web3 Boilerplate',
-    description: 'Web3 Boilerplate by Wonderland.',
+    title: 'Next.js Boilerplate',
+    description: 'Next.js Boilerplate.',
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@DeFi_Wonderland',
-    creator: '@DeFi_Wonderland',
-    title: 'Web3 Boilerplate',
-    description: 'Web3 Boilerplate by Wonderland.',
+    title: 'Next.js Boilerplate',
+    description: 'Next.js Boilerplate.',
   },
 };
 
