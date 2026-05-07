@@ -57,19 +57,11 @@ export default defineConfig({
     },
   ],
 
-  /* Run your forked Sepolia & build and start local dev server before starting the tests */
-  webServer: [
-    {
-      command: 'pnpm test:fork:latest',
-      url: 'http://127.0.0.1:8545',
-      reuseExistingServer: true,
-      timeout: 120 * 1000,
-    },
-    {
-      command: 'pnpm build && pnpm start',
-      url: 'http://localhost:3000',
-      reuseExistingServer: !process.env.CI,
-      timeout: 120 * 1000,
-    },
-  ],
+  /* Build and start local dev server before starting the tests */
+  webServer: {
+    command: 'pnpm build && pnpm start',
+    url: 'http://localhost:3000',
+    reuseExistingServer: !process.env.CI,
+    timeout: 120 * 1000,
+  },
 });
